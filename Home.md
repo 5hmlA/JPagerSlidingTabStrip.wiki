@@ -1,4 +1,4 @@
-> 相信国内的很多应用都和微信的界面结构很像，都是一个底部导航栏+ViewPager,或者就是新闻类的顶部导航栏+ViewPager的模式，当然导航栏的实现方式有很多种，比如RadioGroup+RadioButton ，TabLayout([Android 底部导航栏 (底部 Tab) 最佳实践](https://juejin.im/post/5901b564570c35005804424b?utm_source=gold_browser_extension) 这篇文章讲了很多方式)，今天主要介绍一个开源库，只要一个adapter就能完成(设置默认)。
+> Welcome to the JPagerSlidingTabStrip wiki!
 # [Github地址](https://github.com/ZuYun/JPagerSlidingTabStrip)
 ![](https://github.com/ZuYun/JPagerSlidingTabStrip/blob/master/gifs/new.gif)  ![face1.gif](http://upload-images.jianshu.io/upload_images/1088393-5d0b921f2726f7fe.gif?imageMogr2/auto-orient/strip)
 
