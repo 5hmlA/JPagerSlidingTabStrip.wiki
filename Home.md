@@ -82,11 +82,12 @@
  - 后面两个方法的区别是：getPageIconResIds只需要两个数组，getPageIconResId需要一个数组+多个selector文件
     
 
-	mTitles = getResources().getStringArray(R.array.tabs);
+```	
+        mTitles = getResources().getStringArray(R.array.tabs);
 	//for getPageIconResIds
-    mNormal = new int[] { R.drawable.ic_tab_msg, R.drawable.ic_tab_contact, 
+        mNormal = new int[] { R.drawable.ic_tab_msg, R.drawable.ic_tab_contact, 
 							R.drawable.ic_tab_moments, R.drawable.ic_tab_profile };
-    mChecked = new int[] { R.drawable.ic_tab_msg_h, R.drawable.ic_tab_contact_h,
+        mChecked = new int[] { R.drawable.ic_tab_msg_h, R.drawable.ic_tab_contact_h,
                			 R.drawable.ic_tab_moments_h, R.drawable.ic_tab_profile_h };
 	//for getPageIconResId (需要selector)
     mSelectors = new int[] { R.drawable.tab_msg, R.drawable.tab_contact, R.drawable.tab_moment, R.drawable.tab_profile };
@@ -95,7 +96,7 @@
     	<item android:state_checked="true" android:drawable="@drawable/ic_tab_msg_h"/>
     	<item android:drawable="@drawable/ic_tab_msg"/>
 	</selector>
-
+```
 ## 4，绑定ViewPager
  
 	(JPagerSlidingTabStrip) buttomTabStrip.bindViewPager(viewpager);
