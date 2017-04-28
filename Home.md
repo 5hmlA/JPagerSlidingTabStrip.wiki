@@ -123,7 +123,7 @@
  	- 比如这个效果 
 ![custom.gif](http://upload-images.jianshu.io/upload_images/1088393-50c3baa27caeb22f.gif?imageMogr2/auto-orient/strip)
 
-
+```
 		示例代码：
 		public class CustomTabStyle extends JTabStyle {
 		    private Path mTrianglePath = new Path();
@@ -159,7 +159,7 @@
 		    }
 		}
 
-
+```
 ## setIndicatorHeight（int）和setCornerRadio()
 
 ![shuxin.png](http://upload-images.jianshu.io/upload_images/1088393-7c331cfd8c527d25.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
